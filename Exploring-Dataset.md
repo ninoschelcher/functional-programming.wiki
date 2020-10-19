@@ -14,5 +14,7 @@ This dataset is about the parking areas with the corresponding specifications li
 - Out of all 1558 parking areas from the dataset, only 125 are accessible by people who rely on a wheelchair, which is roughly 8%.
 - From the 51 parking areas that offer more than 1000 > parking spaces there are only 10 accessible by people who rely on a wheelchair.
 
+I found this dataset very interesting cause it has some very usefull variables that could be compared to each other.
+
 ## Betaalmethoden Dataset
 [Link to dataset](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-BETAALMETHODE-GEBIED/r3rs-ibz5)
