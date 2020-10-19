@@ -3,10 +3,12 @@
 This exercise is for exploring the datasets that were handed to us and find some interesting insights that could be used for our project. I've looked at a few datasets and see what i could find from them. All the datasets come from [here](https://opendata.rdw.nl/browse?category=Parkeren&provenance=official).
 
 ## Gebied Dataset
+This dataset is about all the different parking areas in the Netherlands with the purpose of use. 
 [Link to dataset](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEBIED/adw6-9hsg/)
 - There are 3898 parking areas where you have to pay in the Netherlands, thats about 46% of all parking areas.
 
 ## Specificaties Parkeergebied Dataset
+This dataset is about the parking areas with the corresponding specifications like amount of parking spots, charging option and if its accessible for disabled people.
 [Link to dataset](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-SPECIFICATIES-PARKEERGEBIED/b3us-f26s)
 - Out of all the parking spaces from the dataset (730642), only 1072 have a option to charge a car.
 - Out of all 1558 parking areas from the dataset, only 125 are accessible by people who rely on a wheelchair, which is roughly 8%.
