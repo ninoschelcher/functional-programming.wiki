@@ -106,3 +106,5 @@ const showCircles = (formattedAnswers) => {
   })
 }
 ```
+
+![result](https://github.com/ninoschelcher/functional-programming/blob/main/media/cleancode_favouritecolor.png)
