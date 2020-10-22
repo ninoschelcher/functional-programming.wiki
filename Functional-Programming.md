@@ -1,5 +1,5 @@
-# What is Functional Programming?
+## What is Functional Programming?
 
-# Higher Order Functions
+## Higher Order Functions
 
-# How did i apply Functional Programming
+## How did i apply Functional Programming
