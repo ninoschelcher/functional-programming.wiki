@@ -8,4 +8,4 @@ To practice with cleaning up data with functional programming we got handed the 
 
 ## Cleaning the data
 
-After doing some pre-work i opened my VSCode and started coding. I've never really worked with a json file that was this big. 
+After doing some pre-work i opened my VSCode and started coding. I've never really worked with a json file that was this big, so i was already thinking about how to get this file into my JS file since this was a JSON file. I tried it with fetch the first time which worked but i wanted to make the code as easy as possible for myself.
