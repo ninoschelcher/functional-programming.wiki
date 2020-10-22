@@ -1,0 +1,1 @@
+To practice with cleaning up data with functional programming we got handed the survey from information design to try clean some data. 
