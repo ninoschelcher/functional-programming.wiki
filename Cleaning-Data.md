@@ -43,6 +43,7 @@ const removeFaultyAnswers = (specificAnswers) => {
 ```
 
 ### Formatting Entries
+Now that we know our array with data is (mostly) clean we can start by formatting the rest of the data that is still in the array to hexcodes. This was probably the most difficult function cause there were a few scenarios for code that wasn't ready for use yet. Some colours were written out fully, by making an object and pairing them to a correct hexcode i was able to turn them into hexcodes. Some answers didn't have a hash yet so that was not that hard. 
 ```javascript
 const formatAnswers = (correctedAnswers) => {
   let rightAnswers = [];
@@ -83,6 +84,7 @@ const formatAnswers = (correctedAnswers) => {
 ```
 
 ### Place Colors in DOM 
+I Thought it would be nice to show all these colours in the browser so i made a little function that creates a individual div for every answer and makes it fancy.
 ```javascript
 const showCircles = (formattedAnswers) => {
   formattedAnswers.forEach(answer => {
