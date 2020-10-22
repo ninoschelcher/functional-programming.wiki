@@ -4,4 +4,4 @@ In Functional Programming you write your program with (pure) functions. Pure fun
 ## Higher Order Functions
 Higher Order Functions are functions that take other functions as arguments or can return functions as their results. You can make your look way simpler when using Higher Order Functions. Instead of looping over your array to get all values, you can use `forEach()` to print all values to your console.
 
-## What is my opinion and how did i use Functional Programming
+## What is my opinion and how did i use Functional Programming?
