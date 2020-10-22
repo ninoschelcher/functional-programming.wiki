@@ -47,7 +47,7 @@ const removeFaultyAnswers = (specificAnswers) => {
 const formatAnswers = (correctedAnswers) => {
   let rightAnswers = [];
   let wrongAnswers = [];
-  
+
   const allWrittenColours = {
     legergroen: '#54552B',
     staal: '#5D6565',
@@ -63,20 +63,23 @@ const formatAnswers = (correctedAnswers) => {
     answer = answer.split('.').join("");
     answer = answer.split(" ")[0];
     answer = answer.toLowerCase();
-    if(answer.charAt(0) == '#') {
-      rightAnswers.push(answer);
+
+    if (writtenColours.includes(answer)) {
+    wrongAnswers.push(allWrittenColours[answer]);
     } else {
-      if(writtenColours.includes(answer)) {
-        wrongAnswers.push(allWrittenColours[answer]);
-      } else {
+      if(answer.charAt(0) != '#') {
         answer = '#' + answer;
-        rightAnswers.push(answer);
       }
+      if (answer.length > 4 && answer.length < 7) {
+        answer = answer.slice(0, 4);
+      }
+      rightAnswers.push(answer);
     }
   });
 
   let cleanedData = wrongAnswers.concat(rightAnswers).sort();
   showCircles(cleanedData);
+}
 ```
 
 ### Place Colors in DOM 
