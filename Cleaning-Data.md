@@ -32,7 +32,7 @@ const getSpecificAnswer = (surveyData, surveyQuestion) => {
 ```
 
 ### Removing Invalid Entries
-
+After the right question answers have been selected and put in a new array it gets send into this function. This function filters the whole array and 'removes' the values which are empty or have other weird numbers that don't mean anything. This higher order function gave me a bit of a headache in the beginning cause it didn't give me any result or gave me the wrong result but i finally got it together.## 
 ```javascript
 const removeFaultyAnswers = (specificAnswers) => {
   const faultyFilter = specificAnswers.filter(answer => {
