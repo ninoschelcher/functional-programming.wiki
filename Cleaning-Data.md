@@ -23,13 +23,12 @@ After i figured out how to get my data into my JS file to use i wrote down the f
 The 'magic' in this function is that it 'grabs' the name of the row that has been filled in at SurveyQuestion, so that its (sort of) dynamic you can fill in every row from the survey and you can fill it in there. After the right answers have been pushed into a new array the next function in line is being called with that array as a parameter.
 ```javascript
 const surveyData = data;
-let surveyQuestion = "lievelingskleur";
-let cleanData = getSpecificAnswer(surveyData, surveyQuestion);
+const surveyQuestion = "lievelingskleur";
 
 const getSpecificAnswer = (surveyData, surveyQuestion) => {
   let specificAnswers = [];
   surveyData.map(surveyData => specificAnswers.push(surveyData[surveyQuestion]))
-  removeFaultyAnswers(specificAnswers);
+  return specificAnswers;
 }
 ```
 
@@ -40,14 +39,14 @@ const removeFaultyAnswers = (specificAnswers) => {
   const faultyFilter = specificAnswers.filter(answer => {
     return answer !== '' && answer !== '/' && answer !== '0';
   });
-  formatAnswers(faultyFilter);
+  return faultyFilter;
 }
 ```
 
 ### Formatting Entries
 Now that we know our array with data is (mostly) clean we can start by formatting the rest of the data that is still in the array to hexcodes. This was probably the most difficult function cause there were a few scenarios for code that wasn't ready for use yet. Some colours were written out fully, by making an object and pairing them to a correct hexcode i was able to turn them into hexcodes. Some answers didn't have a hash yet so that was not that hard. 
 ```javascript
-const formatAnswers = (correctedAnswers) => {
+const formatCorrectAnswers = (correctedAnswers) => {
   let rightAnswers = [];
   let wrongAnswers = [];
 
@@ -70,7 +69,7 @@ const formatAnswers = (correctedAnswers) => {
     if (writtenColours.includes(answer)) {
     wrongAnswers.push(allWrittenColours[answer]);
     } else {
-      if(answer.charAt(0) != '#') {
+      if (answer.charAt(0) != '#') {
         answer = '#' + answer;
       }
       if (answer.length > 4 && answer.length < 7) {
@@ -80,8 +79,8 @@ const formatAnswers = (correctedAnswers) => {
     }
   });
 
-  let cleanedData = wrongAnswers.concat(rightAnswers).sort();
-  showCircles(cleanedData);
+  const cleanedData = wrongAnswers.concat(rightAnswers).sort();
+  return cleanedData;
 }
 ```
 
@@ -98,7 +97,7 @@ const showCircles = (formattedAnswers) => {
     colourCode.innerText = answer;
     favouriteColour.className = 'favouritecolour'
     favouriteColour.style.backgroundColor = answer;
-    if(answer === '#ffffff') {
+    if (answer === '#ffffff') {
       favouriteColour.style.border = "3px solid black";
     }
 
