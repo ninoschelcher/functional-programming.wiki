@@ -1,3 +1,5 @@
+At the start of Week 2 of the course we had brainstorming sessions with our support group. During the 
+
 ## Parking Facilities for Electric Cars
 
 - How much charging points are available in parking garages? — **Specificaties Parkeergebieden Chargingpoint**
