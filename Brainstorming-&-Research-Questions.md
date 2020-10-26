@@ -1,4 +1,4 @@
-At the start of Week 2 of the course we had brainstorming sessions with our support group. During the 
+At the start of Week 2 of the course we had brainstorming sessions with our support group. During the brainstorm session we talked about all the things that were in the datasets and wrote down in a mindmap what they could be useful for.
 
 ## Parking Facilities for Electric Cars
 
