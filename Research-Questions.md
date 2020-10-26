@@ -1,1 +1,21 @@
-After the brainstorm 
+## Parking Facilities for Electric Cars
+
+- How much charging points are available in parking garages? — **Specificaties Parkeergebieden Chargingpoint**
+- How big is the growth of charging points in the Netherlands? — **Parkeergebied Begintijd & Laadpalen**
+- A lot of people are changing from 'normal' cars to electric cars, are there even enough charging points for all these cars? **
+- Charging points capacity per city in The Netherlands — **Oplaadpalen, Geolocatie**
+- Where are the most difficult places to charge your car in a parking garage in the Netherlands (per province?) — **Tijd, Laadpunten & Geolocatie?**
+- Does parking garage capacity have impact on how many charging points there are available in a parking garage? — **Capaciteit en laadpunten**
+- Where is the 'cheapest' place to charge your car in a parking garage in the Netherlands?— **Tarieven, Locatie & Laadpalen?**
+
+### Uncertainties about charging points
+
+- If you have an electric car, do you pay the same fee as everyone for the space you take or do you pay for charging the car?
+
+### Questions that could maybe be answered with an external dataset?
+
+- How much space is there for charging points on the street? — **Externe Dataset?** 
+- Since when did the rise of charging points start? — **Externe Data(set)?**
+- What have charging stations had to make room for? — **Info?**
+- Are neighbourhoods with private charging points more expensive than other places? — **Externe Dataset?**
+- How long do people charge their car for on average? — **Externe Dataset?**
