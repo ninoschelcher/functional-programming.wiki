@@ -34,5 +34,6 @@ To get a better feeling about what kind of questions i could answer, i wrote the
 - Are neighbourhoods with private charging points more expensive than other places? — **Externe Dataset?**
 - How long do people charge their car for on average? — **Externe Dataset?**
 
-### Potential External Dataset?
-- (test)][https://data.amsterdam.nl/datasets/vhPVaBEEW6vbCA/parkeertariefgebieden-parkeergarages-en-parkeerautomaten/]
+### Potential External Datasets?
+- [Parking Rates, Parking Garages and Parking Machines in Amsterdam](https://data.amsterdam.nl/datasets/vhPVaBEEW6vbCA/parkeertariefgebieden-parkeergarages-en-parkeerautomaten/) — 
+- [Static Information Charging Points in Amsterdam](https://emobilitygetstatchargingpointvipprdnl.azurewebsites.net/GetStatChargingStationProxy.svc?wsdl) —
