@@ -46,7 +46,7 @@ const removeFaultyAnswers = (specificAnswers) => {
 ### Formatting Entries
 Now that we know our array with data is (mostly) clean we can start by formatting the rest of the data that is still in the array to hexcodes. This was probably the most difficult function cause there were a few scenarios for code that wasn't ready for use yet. Some colours were written out fully, by making an object and pairing them to a correct hexcode i was able to turn them into hexcodes. Some answers didn't have a hash yet so that was not that hard. 
 ```javascript
-const formatCorrectAnswers = (correctedAnswers) => {
+const formatAnswers = (correctedAnswers) => {
   let rightAnswers = [];
   let wrongAnswers = [];
 
@@ -61,7 +61,7 @@ const formatCorrectAnswers = (correctedAnswers) => {
 
   const writtenColours = Object.keys(allWrittenColours)
 
-  correctedAnswers.forEach(answer => {
+  correctedAnswers.map(answer => {
     answer = answer.split('.').join("");
     answer = answer.split(" ")[0];
     answer = answer.toLowerCase();
@@ -88,7 +88,7 @@ const formatCorrectAnswers = (correctedAnswers) => {
 I Thought it would be nice to show all these colours in the browser so i made a little function that creates a individual div for every answer and makes it fancy.
 ```javascript
 const showCircles = (formattedAnswers) => {
-  formattedAnswers.forEach(answer => {
+  formattedAnswers.map(answer => {
     const block = document.createElement('div');
     const favouriteColour = document.createElement('div');
     const colourCode = document.createElement('p');
@@ -106,6 +106,11 @@ const showCircles = (formattedAnswers) => {
     block.appendChild(favouriteColour);
   })
 }
+
+const cleanData = getSpecificAnswer(surveyData, surveyQuestion);
+const faultyAnswers = removeFaultyAnswers(cleanData);
+const formattedAnswers = formatAnswers(faultyAnswers);
+const finishedData = showCircles(formattedAnswers);
 ```
 
 ![result](https://github.com/ninoschelcher/functional-programming/blob/main/media/cleancode_favouritecolor.png)
