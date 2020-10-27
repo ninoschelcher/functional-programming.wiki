@@ -33,3 +33,6 @@ To get a better feeling about what kind of questions i could answer, i wrote the
 - What have charging stations had to make room for? — **Info?**
 - Are neighbourhoods with private charging points more expensive than other places? — **Externe Dataset?**
 - How long do people charge their car for on average? — **Externe Dataset?**
+
+### Potential External Dataset?
+- (test)][https://data.amsterdam.nl/datasets/vhPVaBEEW6vbCA/parkeertariefgebieden-parkeergarages-en-parkeerautomaten/]
