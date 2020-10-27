@@ -2,6 +2,7 @@ At the start of Week 2 of the course we had brainstorming sessions with our supp
 
 ## Mindmap
 We wrote down the different datasets that were available in our mindmap and split them up in the different variables that were available in that dataset. This gave us a better overview of what was available and what could be a combination to compare.
+
 ![mindmap](https://github.com/ninoschelcher/functional-programming/blob/main/media/mindmap.png)
 
 ## Research Question
