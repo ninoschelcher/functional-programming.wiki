@@ -8,6 +8,7 @@ After brainstorming and looking at all the datasets i thought that electric cars
 
 - How do charging point opportunities differ from within the Randstad and outside?
 
+I thought this could be an interesting question, a lot of people live outside the Randstad and to travel to their office withing The Randstad they have to use a car (could be electric) are there any big differences between the charging opportunities within and outside of The Randstad
 
 ***
 
