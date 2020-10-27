@@ -18,6 +18,8 @@ I found this dataset very interesting cause it has some very useful variables th
 
 ## Betaalmethoden Dataset
 [Link to dataset](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-BETAALMETHODE-GEBIED/r3rs-ibz5)
+- A lot of different payment methods that could be divided into different categories.
+- Shows if a parking garage has payment at the beginning or exit of the garage.
 
 ## Interesting topics
 - Over the last few years Amsterdam has been in the news for it's high prices for parking, is this really true? How do other cities in the Netherlands compare to Amsterdam?
