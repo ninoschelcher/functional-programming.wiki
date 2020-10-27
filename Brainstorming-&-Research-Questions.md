@@ -3,8 +3,16 @@ At the start of Week 2 of the course we had brainstorming sessions with our supp
 ## Mindmap
 ![mindmap](https://github.com/ninoschelcher/functional-programming/blob/main/media/mindmap.png)
 
-## Parking Facilities for Electric Cars
+## Research Question
+After brainstorming and looking at all the datasets i thought that electric cars was an interesting topic, it's upcoming + a relevent topic since electric cars are 'better' for the environment. So i came up with the following research question:
 
+- How do charging point opportunities differ from within the Randstad and outside?
+
+
+***
+
+## Questions about Electric Cars
+To get a better feeling about what kind of questions i could answer, i wrote them down together with the datasets i could use to find answers to them. 
 - How much charging points are available in parking garages? — **Specificaties Parkeergebieden Chargingpoint**
 - How big is the growth of charging points in the Netherlands? — **Parkeergebied Begintijd & Laadpalen**
 - A lot of people are changing from 'normal' cars to electric cars, are there even enough charging points for all these cars? **Geregistreerde auto's & Laadpunten**
@@ -12,6 +20,7 @@ At the start of Week 2 of the course we had brainstorming sessions with our supp
 - Where are the most difficult places to charge your car in a parking garage in the Netherlands (per province?) — **Tijd, Laadpunten & Geolocatie?**
 - Does parking garage capacity have impact on how many charging points there are available in a parking garage? — **Capaciteit en laadpunten**
 - Where is the 'cheapest' place to charge your car in a parking garage in the Netherlands?— **Tarieven, Locatie & Laadpalen?**
+- Why aren't there more charging points at parking spaces? Is it because of the area where the garage is? Is it because of capacity? Maybe because of the payment method you have to use or the usage of the garage, payed or permit? Too expensive?
 
 ### Uncertainties about charging points
 
