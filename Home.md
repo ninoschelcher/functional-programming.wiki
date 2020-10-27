@@ -5,3 +5,4 @@
 3. [Cleaning Data Assignment](https://github.com/ninoschelcher/functional-programming/wiki/Cleaning-Data)
 4. [Functional Programming](https://github.com/ninoschelcher/functional-programming/wiki/Functional-Programming)
 5. [Brainstorming & Research Questions](https://github.com/ninoschelcher/functional-programming/wiki/Brainstorming-&-Research-Questions)
+6. [Fetching & Cleaning RDW Datasets](https://github.com/ninoschelcher/functional-programming/wiki/Fetching-&-Cleaning-RDW-Datasets)
