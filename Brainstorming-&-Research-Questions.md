@@ -16,8 +16,6 @@ After browsing through the different datasets that were available i already noti
 
 ## Other Research Questions
 To get a better feeling about what kind of questions I could answer, I wrote them down together with the datasets I could use to find answers to them.
- 
-- How many charging points are available per parking garage in Amsterdam? — **Specificaties Parkeergebieden, Geolocatie -> ChargingPointCapacity, Location, AreaId**
 
 ### 1. How many charging points are available per parking garage in Amsterdam?
 - **Assumption:** I think that there is a big difference, some garages have a lot while other ones have 1/2 or maybe none. Outside of the centre are probably the ones with more charging points.
