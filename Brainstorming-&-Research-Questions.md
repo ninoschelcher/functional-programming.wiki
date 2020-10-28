@@ -14,15 +14,13 @@ After brainstorming and looking at all the datasets i thought that electric cars
 
 ## Other Research Questions
 To get a better feeling about what kind of questions i could answer, i wrote them down together with the datasets i could use to find answers to them. 
-- How much charging points are available in parking garages? — **Specificaties Parkeergebieden — ChargingPointCapacity**
-- Where is the biggest growth in parking garages with charging points? — **Gebied & Specificaties — StartDateArea & ChargingPointCapacity**
-- A lot of people are changing from 'normal' cars to electric cars, are there even enough charging points for all these cars? **Geregistreerde Auto's & Specificaties — Geregistreerde auto's & ChargingPointCapacity**
-- Amount of charging points capacity per city/province in The Netherlands — **Specificaties & Geolocatie — ChargingPointCapacity & Location**
-- Where is the most difficult place to charge your car in a parking garage in the Netherlands — **Specificaties & Geolocatie — Location, ChargingPointCapacity**
-- Where is the easiest place to charge your car in a parking garage in the Netherlands — **Specificaties & Geolocatie — Location, ChargingPointCapacity**
-- Does parking garage capacity have impact on how many charging points there are available in a parking garage? — **Specificaties —— ChargingPointCapacity & Capacity**
-- Where is the 'cheapest' place to charge your car in a parking garage in the Netherlands?— **Specificaties, Geolocatie & Tariefdeel — ChargingPointCapacity, FareCalculationDesc, AreaManagerId, Location**
-- Why aren't there more charging points at parking spaces? Is it because of the area where the garage is? Is it because of capacity? Maybe because of the payment method you have to use or the usage of the garage, payed or permit? Too expensive?
+- How many garages with parking spots are available in Amsterdam? — Specificaties Parkeergebieden, Geolocatie -> ChargingPointCapacity, Location, AreaId
+- How many electric cars are registered in Amsterdam? — Geregistreerde Auto's —>
+- In which district is it the easiest to find a charging point to charge your car? — Specificaties Parkeergebieden, Geolocatie -> ChargingPointCapacity, Location, AreaId
+- In which district is it the hardest to find a charging point to charge your car? — Specificaties Parkeergebieden, Geolocatie -> ChargingPointCapacity, Location, AreaId
+- Is it more expensive to charge your electric car or park a normal car in a garage? —
+- How many charging points are added in comparison to bought electric cars? —
+- Is it dangerous to have charging points in parking garages? — 
 
 ### Uncertainties about charging points
 
