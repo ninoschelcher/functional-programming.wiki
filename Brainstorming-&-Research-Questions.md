@@ -10,6 +10,8 @@ After brainstorming and looking at all the datasets i thought that electric cars
 
 - Is Amsterdam a good city to have an electric car?
 
+After browsing through the different datasets that were available i already noticed that there weren't a lot of charging points in garages, from my own experience i've noticed that outside 'De ring' there isn't that big of a opportunity to charge your car, while in the centre there are a lot of charging points for people but in comparison to the amount of people that want to charge their car its not that much, you'll almost be fighting for a place.
+
 ***
 
 ## Other Research Questions
