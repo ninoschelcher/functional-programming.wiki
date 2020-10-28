@@ -15,14 +15,46 @@ After browsing through the different datasets that were available i already noti
 ***
 
 ## Other Research Questions
-To get a better feeling about what kind of questions i could answer, i wrote them down together with the datasets i could use to find answers to them. 
-- How many garages with parking spots are available in Amsterdam (per district maybe?)? — **Specificaties Parkeergebieden, Geolocatie -> ChargingPointCapacity, Location, AreaId**
-- How many electric cars are registered in Amsterdam? — Geregistreerde Auto's — 
-- In which district is it the easiest to find a charging point to charge your car? — **Specificaties Parkeergebieden, Geolocatie -> ChargingPointCapacity, Location, AreaId**
-- In which district is it the hardest to find a charging point to charge your car? — **Specificaties Parkeergebieden, Geolocatie -> ChargingPointCapacity, Location, AreaId**
-- Is a parking garage that has charging points more expensive than one without charging points? —
-- Are the opening times of parking garages with charging points convenient for people who charge their car during work times? — 
-- Is it dangerous to have charging points in parking garages? — 
+To get a better feeling about what kind of questions I could answer, I wrote them down together with the datasets I could use to find answers to them.
+ 
+- How many charging points are available per parking garage in Amsterdam? — **Specificaties Parkeergebieden, Geolocatie -> ChargingPointCapacity, Location, AreaId**
+
+### 1. How many charging points are available per parking garage in Amsterdam?
+- **Assumption:** I think that there is a big difference, some garages have a lot while other ones have 1/2 or maybe none. Outside of the centre are probably the ones with more charging points.
+- **Dataset:**
+   * Test
+   * Test
+
+- **Variables:**
+
+### 2. How many electric cars are registered in Amsterdam compared to the population?
+- **Assumption:** I think there is definitely a rise of electric cars in Amsterdam, in the more richer neighbourhoods people have more access to a personal/private charging point for their car. And since it's better for the environment a lot of people probably want to change or are already changed to an electric car.
+- **Dataset:**
+   * Test
+   * Test
+- **Variables:**
+
+### 3. In which district is it the easiest/hardest to find a charging point for you car?
+- **Assumption:**
+- **Dataset:**
+  * Test
+  * Test
+- **Variables:**
+
+### 4. Is a parking garage that has charging points more expensive than one without charging points?
+- **Assumption:**
+- **Dataset:**
+  * Test
+  * Test
+- **Variables:**
+
+### 5. Are parking garages with charging points convenient for people who charge their car during work times?
+- **Assumption:**
+- **Dataset:**
+   * Test
+   * Test
+- **Variables:**
+
 
 ### Uncertainties about charging points
 
