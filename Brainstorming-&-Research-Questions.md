@@ -21,7 +21,7 @@ To get a better feeling about what kind of questions i could answer, i wrote the
 - In which district is it the easiest to find a charging point to charge your car? — **Specificaties Parkeergebieden, Geolocatie -> ChargingPointCapacity, Location, AreaId**
 - In which district is it the hardest to find a charging point to charge your car? — **Specificaties Parkeergebieden, Geolocatie -> ChargingPointCapacity, Location, AreaId**
 - Is a parking garage that has charging points more expensive than one without charging points? —
-- Are the parking garages with charging points convenient for people who charge their car during work times? — 
+- Are the opening times of parking garages with charging points convenient for people who charge their car during work times? — 
 - Is it dangerous to have charging points in parking garages? — 
 
 ### Uncertainties about charging points
