@@ -74,12 +74,12 @@ To get a better feeling about what kind of questions I could answer, I wrote the
 
 - **Variables:**
 
+***
+
 ### Uncertainties about charging points
 
 - If you have an electric car, do you pay the same fee as everyone for the space you take or do you only pay for charging the car?
 - I don't really have data about charging points that are available on the street, only in parking garages. 
-
-***
 
 ### Questions that could maybe be answered with an external dataset?
 
