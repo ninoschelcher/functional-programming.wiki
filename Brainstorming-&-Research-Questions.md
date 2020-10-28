@@ -19,6 +19,7 @@ To get a better feeling about what kind of questions I could answer, I wrote the
 
 ### 1. How many charging points are available per parking garage in Amsterdam?
 - **Assumption:** I think that there is a big difference, some garages have a lot while other ones have 1/2 or maybe none. Outside of the centre are probably the ones with more charging points.
+
 - **Dataset:**
    * Test
    * Test
@@ -27,6 +28,7 @@ To get a better feeling about what kind of questions I could answer, I wrote the
 
 ### 2. How many electric cars are registered in Amsterdam compared to the population?
 - **Assumption:** I think there is definitely a rise of electric cars in Amsterdam, in the more richer neighbourhoods people have more access to a personal/private charging point for their car. And since it's better for the environment a lot of people probably want to change or are already changed to an electric car.
+
 - **Dataset:**
    * Test
    * Test
