@@ -8,9 +8,7 @@ We wrote down the different datasets that were available in our mindmap and spli
 ## Research Question
 After brainstorming and looking at all the datasets i thought that electric cars was an interesting topic, it's upcoming + a relevent topic since electric cars are 'better' for the environment. So i came up with the following research question:
 
-- How do charging point opportunities differ from within the Randstad and outside?
-
-I thought this could be an interesting question, a lot of people live outside the Randstad and to travel to their office within The Randstad they have to use a car (could be electric) are there any big differences between the charging opportunities within and outside of The Randstad
+- Is Amsterdam a good city to have an electric car?
 
 ***
 
