@@ -43,24 +43,37 @@ To get a better feeling about what kind of questions I could answer, I wrote the
 - **Dataset:**
     * [Specificatie Parkeergebied](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-SPECIFICATIES-PARKEERGEBIED/b3us-f26s) — Information about parking garages with specifications like Capacity, Charging Points and Disabled Access. 
     * [GEO Parkeer Garages](https://opendata.rdw.nl/Parkeren/GEO-Parkeer-Garages/t5pc-eb34) — Geographical data about the specific parking garages.
+
 - **Variables:**
     * **ChargingPointCapacity** – Amount of charging points in a garage (number)
     * **Location** — Data that consists of Latitude and Longitude (number)
     * **AreaId** — Number to identify specific garage, can be combined to find geo location of garage with charging point (number/text)
 
 ### 4. Is a parking garage that has charging points more expensive than one without charging points?
-- **Assumption:**
+- **Assumption:** 
+
 - **Dataset:**
-  * Test
-  * Test
+    * [Specificatie Parkeergebied](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-SPECIFICATIES-PARKEERGEBIED/b3us-f26s) — Information about parking garages with specifications like Capacity, Charging Points and Disabled Access. 
+    * [Tariefdeel](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-TARIEFDEEL/534e-5vdg) — Data about the fares of different parking spaces and the dates it started.
+
 - **Variables:**
+    * **ChargingPointCapacity** – Amount of charging points in a garage (number)
+    * **AreaManagerId** — Identification code for area administrator (number)
+    * **FareCalculationDesc** — Describes how much the fare is of a parking spot (number/text)
 
 ### 5. Are parking garages with charging points convenient for people who charge their car during work times?
 - **Assumption:**
+
 - **Dataset:**
-   * Test
-   * Test
+    * [Specificatie Parkeergebied](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-SPECIFICATIES-PARKEERGEBIED/b3us-f26s) — Information about parking garages with specifications like Capacity, Charging Points and Disabled Access. 
+   * [Tijdvak](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-TIJDVAK/ixf8-gtwq/data) — Information about opening and closing times of a parking garage.
+
 - **Variables:**
+    * **ChargingPointCapacity** – Amount of charging points in a garage (number)
+    * **AreaId** — Number to identify specific garage, can be combined to find geo location of garage with charging point (number/text)
+    * **StartTimeTimeFrame** — Specific time the parking space opens. (number)
+    * **EndTimeTimeFrame** — Specific time the parking space closes. (number)
+
 
 
 ### Uncertainties about charging points
