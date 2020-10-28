@@ -14,10 +14,10 @@ After brainstorming and looking at all the datasets i thought that electric cars
 
 ## Other Research Questions
 To get a better feeling about what kind of questions i could answer, i wrote them down together with the datasets i could use to find answers to them. 
-- How many garages with parking spots are available in Amsterdam? — Specificaties Parkeergebieden, Geolocatie -> ChargingPointCapacity, Location, AreaId
+- How many garages with parking spots are available in Amsterdam? — **Specificaties Parkeergebieden, Geolocatie -> ChargingPointCapacity, Location, AreaId**
 - How many electric cars are registered in Amsterdam? — Geregistreerde Auto's —>
-- In which district is it the easiest to find a charging point to charge your car? — Specificaties Parkeergebieden, Geolocatie -> ChargingPointCapacity, Location, AreaId
-- In which district is it the hardest to find a charging point to charge your car? — Specificaties Parkeergebieden, Geolocatie -> ChargingPointCapacity, Location, AreaId
+- In which district is it the easiest to find a charging point to charge your car? — **Specificaties Parkeergebieden, Geolocatie -> ChargingPointCapacity, Location, AreaId**
+- In which district is it the hardest to find a charging point to charge your car? — **Specificaties Parkeergebieden, Geolocatie -> ChargingPointCapacity, Location, AreaId**
 - Is it more expensive to charge your electric car or park a normal car in a garage? —
 - How many charging points are added in comparison to bought electric cars? —
 - Is it dangerous to have charging points in parking garages? — 
