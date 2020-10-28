@@ -1,4 +1,4 @@
-At the start of Week 2 of the course we had brainstorming sessions with our support group. We talked about ideas we already had about the datasets we got from RDW. After the brainstorm i brainstormed a bit for myself to get some more ideas.
+At the start of Week 2 of the course we had brainstorming sessions with our support group. We talked about ideas we already had about the datasets we got from RDW. After the brainstorm I brainstormed a bit for myself to get some more ideas.
 
 ## Mindmap
 We wrote down the different datasets that were available in our mindmap and split them up in the different variables that were available in that dataset. This gave us a better overview of what was available and what could be a combination to compare.
@@ -6,7 +6,7 @@ We wrote down the different datasets that were available in our mindmap and spli
 ![mindmap](https://github.com/ninoschelcher/functional-programming/blob/main/media/mindmap.png)
 
 ## Research Question
-After brainstorming and looking at all the datasets i thought that electric cars was an interesting topic, it's upcoming + a relevent topic since electric cars are 'better' for the environment. So i came up with the following research question:
+After brainstorming and looking at all the datasets I thought that electric cars was an interesting topic, it's upcoming + a relevent topic since electric cars are 'better' for the environment. So I came up with the following research question:
 
 ## Is Amsterdam a good city to have an electric car?
 
@@ -29,20 +29,24 @@ To get a better feeling about what kind of questions I could answer, I wrote the
    * **Location** — Data that consists of Latitude and Longitude (number)
    * **AreaId** — Number to identify specific garage, can be combined to find geo location of garage with charging point (number/text)
 
-### 2. How many electric cars are registered in Amsterdam compared to all cars?
+### 2. How many electric cars are registered in Amsterdam?
 - **Assumption:** I think there is definitely a rise of electric cars in Amsterdam, in the more richer neighbourhoods people have more access to a personal/private charging point for their car. And since it's better for the environment a lot of people probably want to change or are already changed to an electric car.
 
 - **Dataset:**
-   * Test
-   * Test
+   * [Elektrische Voertuigen](https://opendata.rdw.nl/Voertuigen/Elektrische-voertuigen/w4rt-e856/data)
+
 - **Variables:**
 
 ### 3. In which district is it the easiest/hardest to find a charging point for you car?
-- **Assumption:**
+- **Assumption:** This is a tricky one, I have a mixed feelings about it. It's probably harder to find a parking spot in the centre cause more people are working in the centre of Amsterdam but there are a lot of charging spots. But meanwhile in other districts, for example Nieuw-West there are not a lot of charging spots while there are more people buying an electric car. 
+ 
 - **Dataset:**
-  * Test
-  * Test
+    * [Specificatie Parkeergebied](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-SPECIFICATIES-PARKEERGEBIED/b3us-f26s) — Information about parking garages with specifications like Capacity, Charging Points and Disabled Access. 
+    * [GEO Parkeer Garages](https://opendata.rdw.nl/Parkeren/GEO-Parkeer-Garages/t5pc-eb34) — Geographical data about the specific parking garages.
 - **Variables:**
+    * **ChargingPointCapacity** – Amount of charging points in a garage (number)
+    * **Location** — Data that consists of Latitude and Longitude (number)
+    * **AreaId** — Number to identify specific garage, can be combined to find geo location of garage with charging point (number/text)
 
 ### 4. Is a parking garage that has charging points more expensive than one without charging points?
 - **Assumption:**
