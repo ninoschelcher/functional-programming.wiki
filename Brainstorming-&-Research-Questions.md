@@ -20,7 +20,8 @@ To get a better feeling about what kind of questions i could answer, i wrote the
 - How big is the growth of charging points in the Netherlands? — **Gebied — StartDateArea & ChargingPointCapacity**
 - A lot of people are changing from 'normal' cars to electric cars, are there even enough charging points for all these cars? **Geregistreerde Auto's & Specificaties — Geregistreerde auto's & ChargingPointCapacity**
 - Amount of charging points capacity per city/province in The Netherlands — **Specificaties & Geolocatie — ChargingPointCapacity & Location**
-- Where are the most difficult places to charge your car in a parking garage in the Netherlands (per province?) — **Specificaties & Geolocatie — Location, ChargingPointCapacity**
+- Where is the most difficult place to charge your car in a parking garage in the Netherlands — **Specificaties & Geolocatie — Location, ChargingPointCapacity**
+- Where is the easiest place to charge your car in a parking garage in the Netherlands — **Specificaties & Geolocatie — Location, ChargingPointCapacity**
 - Does parking garage capacity have impact on how many charging points there are available in a parking garage? — **Specificaties —— ChargingPointCapacity & Capacity**
 - Where is the 'cheapest' place to charge your car in a parking garage in the Netherlands?— **Specificaties, Geolocatie & Tariefdeel — ChargingPointCapacity, FareCalculationDesc, AreaManagerId, Location**
 - Why aren't there more charging points at parking spaces? Is it because of the area where the garage is? Is it because of capacity? Maybe because of the payment method you have to use or the usage of the garage, payed or permit? Too expensive?
