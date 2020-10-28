@@ -17,7 +17,7 @@ I thought this could be an interesting question, a lot of people live outside th
 ## Other Research Questions
 To get a better feeling about what kind of questions i could answer, i wrote them down together with the datasets i could use to find answers to them. 
 - How much charging points are available in parking garages? — **Specificaties Parkeergebieden — ChargingPointCapacity**
-- How big is the growth of charging points in the Netherlands? — **Gebied — StartDateArea & ChargingPointCapacity**
+- Where is the biggest growth in parking garages with charging points? — **Gebied & Specificaties — StartDateArea & ChargingPointCapacity**
 - A lot of people are changing from 'normal' cars to electric cars, are there even enough charging points for all these cars? **Geregistreerde Auto's & Specificaties — Geregistreerde auto's & ChargingPointCapacity**
 - Amount of charging points capacity per city/province in The Netherlands — **Specificaties & Geolocatie — ChargingPointCapacity & Location**
 - Where is the most difficult place to charge your car in a parking garage in the Netherlands — **Specificaties & Geolocatie — Location, ChargingPointCapacity**
