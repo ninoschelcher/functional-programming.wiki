@@ -16,7 +16,7 @@ After browsing through the different datasets that were available i already noti
 
 ## Other Research Questions
 To get a better feeling about what kind of questions i could answer, i wrote them down together with the datasets i could use to find answers to them. 
-- How many garages with parking spots are available in Amsterdam? — **Specificaties Parkeergebieden, Geolocatie -> ChargingPointCapacity, Location, AreaId**
+- How many garages with parking spots are available in Amsterdam (per district maybe?)? — **Specificaties Parkeergebieden, Geolocatie -> ChargingPointCapacity, Location, AreaId**
 - How many electric cars are registered in Amsterdam? — Geregistreerde Auto's —>
 - In which district is it the easiest to find a charging point to charge your car? — **Specificaties Parkeergebieden, Geolocatie -> ChargingPointCapacity, Location, AreaId**
 - In which district is it the hardest to find a charging point to charge your car? — **Specificaties Parkeergebieden, Geolocatie -> ChargingPointCapacity, Location, AreaId**
