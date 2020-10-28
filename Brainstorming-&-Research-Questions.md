@@ -20,8 +20,8 @@ To get a better feeling about what kind of questions i could answer, i wrote the
 - How many electric cars are registered in Amsterdam? — Geregistreerde Auto's —>
 - In which district is it the easiest to find a charging point to charge your car? — **Specificaties Parkeergebieden, Geolocatie -> ChargingPointCapacity, Location, AreaId**
 - In which district is it the hardest to find a charging point to charge your car? — **Specificaties Parkeergebieden, Geolocatie -> ChargingPointCapacity, Location, AreaId**
-- Is it more expensive to charge your electric car or park a normal car in a garage? —
-- How many charging points are added in comparison to bought electric cars? —
+- Is a parking garage that has charging points more expensive than one without charging points? —
+- Are the parking garages with charging points convenient for people who charge their car during work times? — 
 - Is it dangerous to have charging points in parking garages? — 
 
 ### Uncertainties about charging points
@@ -36,6 +36,7 @@ To get a better feeling about what kind of questions i could answer, i wrote the
 - What have charging stations had to make room for? — **Info?**
 - Are neighbourhoods with private charging points more expensive than other places? — **Externe Dataset?**
 - How long do people charge their car for on average? — **Externe Dataset?**
+- How many charging points are added in comparison to bought electric cars? — **Externe Dataset?**
 
 ### Potential External Datasets?
 - [Parking Rates, Parking Garages and Parking Machines in Amsterdam](https://data.amsterdam.nl/datasets/vhPVaBEEW6vbCA/parkeertariefgebieden-parkeergarages-en-parkeerautomaten/) — 
