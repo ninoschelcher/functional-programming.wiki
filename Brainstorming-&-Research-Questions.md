@@ -25,9 +25,9 @@ To get a better feeling about what kind of questions I could answer, I wrote the
    * [GEO Parkeer Garages](https://opendata.rdw.nl/Parkeren/GEO-Parkeer-Garages/t5pc-eb34) — Geographical data about the specific parking garages.
 
 - **Variables:**
-* ChargingPointCapacity – Amount of charging points in a garage (number)
-* Location — Data that consists of Latitude and Longitude (number)
-* AreaId — Number to identify specific garage (number/text)
+   * **ChargingPointCapacity** – Amount of charging points in a garage (number)
+   * **Location** — Data that consists of Latitude and Longitude (number)
+   * **AreaId** — Number to identify specific garage, can be combined to find geo location of garage with charging point (number/text)
 
 ### 2. How many electric cars are registered in Amsterdam compared to all cars?
 - **Assumption:** I think there is definitely a rise of electric cars in Amsterdam, in the more richer neighbourhoods people have more access to a personal/private charging point for their car. And since it's better for the environment a lot of people probably want to change or are already changed to an electric car.
