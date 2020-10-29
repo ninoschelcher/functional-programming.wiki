@@ -65,6 +65,31 @@ To get a better feeling about what kind of questions I could answer, I wrote the
     * **AreaId** — Number to identify specific garage, can be combined to find geo location of garage with charging point (number/text)
     * **StartTimeTimeFrame** — Specific time the parking space opens. (number)
     * **EndTimeTimeFrame** — Specific time the parking space closes. (number)
+
+### JSON Structure
+Every dataset has a specific JSON structure bound to them, i've noted down 2 entries from the datasets that im gonna use. It's pretty straightforward, things like the `enddatespecifications` & `stardatespecifications` are things that don't seem really clear after looking at them. 
+
+```json
+areaid: "599_KRZM"
+areamanagerid: "599"
+capacity: "1700"
+chargingpointcapacity: "4"
+disabledaccess: "0"
+enddatespecifications: "20991231235959"
+maximumvehicleheight: "0"
+startdatespecifications: "20141101000000"
+```
+The JSON structure listed below is from the geo location dataset, something tricky is that location is nested with other things which have to be removed since they are not relevant for me in this project. Both datasets have areaid that could be compared to find out where the geolocation of a certain parking garage is.
+
+```json
+areadesc: "Parkeergarage Stationsplein (Weert)"
+areaid: "988_STAT"
+areamanagerid: "988"
+enddataarea: "29991231"
+location: {latitude: "51.249263663", longitude: "5.705462804", human_address: "{"address": "", "city": "", "state": "", "zip": ""}"}
+startdataarea: "20141027"
+usageid: "GARAGEP"
+```
 ***
 
 ### Uncertainties about charging points
