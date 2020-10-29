@@ -84,7 +84,7 @@ const formatAnswers = (correctedAnswers) => {
 }
 ```
 
-### Place Colors in DOM 
+### Place colors in DOM 
 I Thought it would be nice to show all these colours in the browser so I made a little function that creates a individual div for every answer and makes it fancy.
 ```javascript
 const showCircles = (formattedAnswers) => {
