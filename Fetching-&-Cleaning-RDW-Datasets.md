@@ -1,5 +1,16 @@
-After practicing cleaning up and transforming data with the survey data, it was time to work with the RDW datasets that i was gonna use for my concept. These following datasets are the ones im gonna use:
+After practicing cleaning up and transforming data with the survey data, it was time to work with the RDW datasets that I was gonna use for my concept. These following datasets are the ones im gonna use:
 - [Specificatie Parkeergebied](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-SPECIFICATIES-PARKEERGEBIED/b3us-f26s) — Information about parking garages with specifications like Capacity, Charging Points and Disabled Access.
 - [Tariefdeel](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-TARIEFDEEL/534e-5vdg) — Data about the fares of different parking spaces and the dates it started.
 - [Tijdvak](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-TIJDVAK/ixf8-gtwq/data) — Information about opening and closing times of a parking garage.
 - [GEO Parkeer Garages](https://opendata.rdw.nl/Parkeren/GEO-Parkeer-Garages/t5pc-eb34) — Geographical data about the specific parking garages.
+
+There were several different variables from these dataset that I was gonna use, I started out with fetching the 'Specificatie Parkeergebied' & 'GEO Parkeer Garages' to figure out where the locations of the parking garages in Amsterdam with charging points were. Before I could start filtering and transform that data it was important to fetch the api endpoints and turn them into JSON.
+
+### Fetch API endpoints
+
+### Get correct rows
+
+### Filters specific rows
+
+### Combine Geolocation & Specifications
+
