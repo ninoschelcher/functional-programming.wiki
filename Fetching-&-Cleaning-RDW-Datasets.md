@@ -7,6 +7,7 @@ After practicing cleaning up and transforming data with the survey data, it was 
 There were several different variables from these dataset that I was gonna use, I started out with fetching the 'Specificatie Parkeergebied' & 'GEO Parkeer Garages' to figure out where the locations of the parking garages in Amsterdam with charging points were. Before I could start filtering and transform that data it was important to fetch the api endpoints and turn them into JSON.
 
 ### Fetch API endpoints
+I've chosen to fetch data in a async function, since i'm dealing with external data I think its a good choice for an async function. You're not always certain you're gonna get something back immediately, with async functions the program will wait until something is returned and then proceeds with the next code. 
 ```javascript
 // Variable Declaration for endpoints & columns.
 const parkingSpecifications = 'https://opendata.rdw.nl/resource/b3us-f26s.json';
