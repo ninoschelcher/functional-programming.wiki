@@ -7,6 +7,27 @@ After practicing cleaning up and transforming data with the survey data, it was 
 There were several different variables from these dataset that I was gonna use, I started out with fetching the 'Specificatie Parkeergebied' & 'GEO Parkeer Garages' to figure out where the locations of the parking garages in Amsterdam with charging points were. Before I could start filtering and transform that data it was important to fetch the api endpoints and turn them into JSON.
 
 ### Fetch API endpoints
+```javascript
+// Variable Declaration for endpoints & columns.
+const parkingSpecifications = 'https://opendata.rdw.nl/resource/b3us-f26s.json';
+const geoLocations = 'https://opendata.rdw.nl/resource/t5pc-eb34.json';
+const row1 = 'chargingpointcapacity';
+const row2 = 'areaid';
+const cityCode = '363';
+
+//Function that fetches the endpoint and returns it as JSON so it's the correct format to be transformed and used.
+const getParkingData = async (url) => {
+  const response = await fetch(url);
+  const data = await response.json();
+  return data;
+}
+
+//Function that calls all the other functions in the program.
+const allParkingData = async () => {
+  const parkingSpotSpecification = await getParkingData(parkingSpecifications);
+  const parkingLocations = await getParkingData(geoLocations);
+}
+```
 
 ### Get correct rows
 
