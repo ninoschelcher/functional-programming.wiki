@@ -33,7 +33,7 @@ const getSpecificAnswer = (surveyData, surveyQuestion) => {
 ```
 
 ### Removing Invalid Entries
-After the right question answers have been selected and put in a new array it gets send into this function. This function filters the whole array and 'removes' the values which are empty or have other weird numbers that don't mean anything. This higher order function gave me a bit of a headache in the beginning cause it didn't give me any result or gave me the wrong result but I finally got it together.## 
+After the right question answers have been selected and put in a new array it gets send into this function. This function filters the whole array and 'removes' the values which are empty or have other weird numbers that don't mean anything. This higher order function gave me a bit of a headache in the beginning because it didn't give me any result or gave me the wrong result but I finally got it together.## 
 ```javascript
 const removeFaultyAnswers = (specificAnswers) => {
   const faultyFilter = specificAnswers.filter(answer => {
@@ -44,7 +44,7 @@ const removeFaultyAnswers = (specificAnswers) => {
 ```
 
 ### Formatting Entries
-Now that we know our array with data is (mostly) clean we can start by formatting the rest of the data that is still in the array to hexcodes. This was probably the most difficult function cause there were a few scenarios for code that wasn't ready for use yet. Some colours were written out fully, by making an object and pairing them to a correct hexcode i was able to turn them into hexcodes. Some answers didn't have a hash yet so that was not that hard. 
+Now that we know our array with data is (mostly) clean we can start by formatting the rest of the data that is still in the array to hexcodes. This was probably the most difficult function because there were a few scenarios for code that wasn't ready for use yet. Some colours were written out fully, by making an object and pairing them to a correct hexcode i was able to turn them into hexcodes. Some answers didn't have a hash yet so that was not that hard. 
 ```javascript
 const formatAnswers = (correctedAnswers) => {
   let rightAnswers = [];
