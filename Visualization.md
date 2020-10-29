@@ -1,1 +1,1 @@
-<Sketches and other datavisualization options here>
+Sketches and other datavisualization options here
