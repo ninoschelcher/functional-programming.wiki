@@ -10,6 +10,6 @@ Within the company there is a department called the Data Lab. Within this depart
 
 ## The Assignment
 
-The idea is that I have to create and build a interactive data story for De Volkskrant. We got handed a few [datasets](https://opendata.rdw.nl/browse?category=Parkeren&provenance=official) about (car) parking in The Netherlands from De Volkskrant. We have to explore and analyze these datasets and find a interesting topic that the De Volkskrant can write an article about.
+The idea is that I have to create and build a interactive data story for De Volkskrant.The Volkskrant handed us a few [datasets](https://opendata.rdw.nl/browse?category=Parkeren&provenance=official) about (car) parking in The Netherlands. We have to explore and analyze these datasets and find an interesting topic to make a visualization about.
 
 After the first 2 weeks we have to present our concept/ideas to the client where you get feedback from them.
