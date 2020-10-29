@@ -41,7 +41,7 @@ To get a better feeling about what kind of questions I could answer, I wrote the
     * **Location** — Data that consists of Latitude and Longitude (number)
     * **AreaId** — Number to identify specific garage, can be combined to find geo location of garage with charging point (number/text)
 
-### 3. Is a parking garage that has charging points more expensive than one without charging points?
+### 3. Is a parking garage in Amsterdam that has charging points more expensive than one without charging points?
 - **Assumption:** This could be an interesting one, I don't think there is gonna be a big difference. Since there aren't a lot of charging points anyways it wouldn't influence the price.
 
 - **Dataset:**
@@ -53,7 +53,7 @@ To get a better feeling about what kind of questions I could answer, I wrote the
     * **AreaManagerId** — Identification code for area administrator (number)
     * **FareCalculationDesc** — Describes how much the fare is of a parking spot (number/text)
 
-### 4. Are parking garages with charging points convenient for people who charge their car during work times?
+### 4.  Are parking garages in Amsterdam with charging points convenient for people who charge their car during work times?
 - **Assumption:** I think parking garage owners have in mind that they should have their garage open all day long, this makes it easier for people with an electric car to park it there. So I think the garages that are for example open from 06:00-24:00 have charging points available for people to charge their cars during the day.
 
 - **Dataset:**
