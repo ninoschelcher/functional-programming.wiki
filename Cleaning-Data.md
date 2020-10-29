@@ -1,6 +1,6 @@
 ## Pre-work
 
-**[Code for practice can be found here](https://github.com/ninoschelcher/functional-programming/blob/main/cleanup.js)**
+**[Code for practice can be found here](https://github.com/ninoschelcher/functional-programming/blob/main/surveyexercise/surveyCleanup.js)**
 
 To practice with cleaning up data with functional programming we got handed the survey from information design to try clean some data. There were a lot of rows to pick from, i've chosen for the **favourite color** row because its not the easiest and not the hardest row either. I know it doesn't fully match the functional programming, but I think its a good start.
 
