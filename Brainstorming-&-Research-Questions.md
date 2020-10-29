@@ -65,15 +65,6 @@ To get a better feeling about what kind of questions I could answer, I wrote the
     * **AreaId** — Number to identify specific garage, can be combined to find geo location of garage with charging point (number/text)
     * **StartTimeTimeFrame** — Specific time the parking space opens. (number)
     * **EndTimeTimeFrame** — Specific time the parking space closes. (number)
-
-### 5. How many electric cars are registered in Amsterdam?
-- **Assumption:** I think there is definitely a rise of electric cars in Amsterdam, in the more richer neighbourhoods people have more access to a personal/private charging point for their car. And since it's better for the environment a lot of people probably want to change or are already changed to an electric car.
-
-- **Dataset:**
-   * [Elektrische Voertuigen](https://opendata.rdw.nl/Voertuigen/Elektrische-voertuigen/w4rt-e856/data)
-
-- **Variables:**
-
 ***
 
 ### Uncertainties about charging points
