@@ -8,7 +8,7 @@ We wrote down the different datasets that were available in our mindmap and spli
 ## Research Question
 After brainstorming and looking at all the datasets I thought that electric cars was an interesting topic, it's upcoming + a relevent topic since electric cars are 'better' for the environment. So I came up with the following research question:
 
-## Is electric charging in Amsterdam parking spaces a viable option?
+## Is electric charging in Amsterdam parking spaces a feasible option?
 
 After browsing through the different datasets that were available I already noticed that there weren't a lot of charging points in garages, from my own experience i've noticed that outside 'De ring' there isn't that big of a opportunity to charge your car, while in the centre there are a lot of charging points for people but in comparison to the amount of people that want to charge their car its not that much, you'll almost be fighting for a place.
 
