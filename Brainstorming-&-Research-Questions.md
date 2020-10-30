@@ -8,7 +8,7 @@ We wrote down the different datasets that were available in our mindmap and spli
 ## Research Question
 After brainstorming and looking at all the datasets I thought that electric cars was an interesting topic, it's upcoming + a relevent topic since electric cars are 'better' for the environment. So I came up with the following research question:
 
-## Is electric charging in Amsterdam parking spaces a accessible option?
+## Is electric charging in Amsterdam parking spaces an accessible option?
 
 After browsing through the different datasets that were available I already noticed that there weren't a lot of charging points in garages, from my own experience i've noticed that outside 'De ring' there isn't that big of a opportunity to charge your car, while in the centre there are a lot of charging points for people but in comparison to the amount of people that want to charge their car its not that much, you'll almost be fighting for a place.
 
@@ -29,7 +29,7 @@ To get a better feeling about what kind of questions I could answer, I wrote the
    * **Location** — Data that consists of Latitude and Longitude (number)
    * **AreaId** — Number to identify specific garage, can be combined to find geo location of garage with charging point (number/text)
 
-### 2. In which district in Amsterdam is it the easiest/hardest to find a charging point for you car?
+### 2. In which part of Amsterdam is it the easiest/hardest to find a charging point for you car?
 - **Assumption:** This is a tricky one, I have a mixed feelings about it. It's probably harder to find a parking spot in the centre cause more people are working in the centre of Amsterdam but there are a lot of charging spots. But meanwhile in other districts, for example Nieuw-West there are not a lot of charging spots while there are more people buying an electric car. 
  
 - **Dataset:**
