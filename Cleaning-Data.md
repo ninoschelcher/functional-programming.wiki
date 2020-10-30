@@ -6,7 +6,7 @@ To practice with cleaning up data with functional programming we could use the s
 
 Before I got into coding I wrote down the possible 'trouble' I would come up against while cleaning data.
 
-![](https://github.com/ninoschelcher/functional-programming/blob/main/media/datacleaning.png)
+![](https://github.com/ninoschelcher/functional-programming/blob/main/wiki_media/datacleaning.png)
 
 ## Cleaning the data
 
