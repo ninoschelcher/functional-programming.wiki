@@ -7,12 +7,16 @@ Week 1 was all about getting information about the assignment and practicing wit
 So, the day started with the kick-off from The Volkskrant. They talked about what they did and what we had to do for the assignment. After the kick-off we had the time to have a look at the datasets they handed us and find interesting insights. In the meantime the support groups were formed where we had to start our first call with, which was a bit awkward because we didn't really know each other 😅 . I also started with trying to do some programming with the survey dataset we could use.
 
 ### Tuesday
+Tuesday was more about recaps of blok tech and the terminal. I went to both of these lectures even though I did blok tech but I thought: hey, you never know if you missed something. I went on and set up my repo for Functional Programming together with adding the information from Monday into my wiki. After setting up the repo  I went on with cleaning the survey data, luckily someone already transformed the dataset into JSON so it was ready to use to clean up. We also had our first stand-up with the support group, which was already less awkward than the day before 😅 .
 
 ### Wednesday
+Wednesday started with a live coding sessions about how to work with the survey data and do something with that. It helped me quite a bit to understand what I could do with my own code. It was followed b
 
 ### Thursday
+During this day you had the option to work on whatever you want, there weren't any lectures. So I took the time to put everything i've done the past week into my wiki to be ready for the meeting with a teacher the next day. In the afternoon me and my support group took some time help each other out if needed so we could all go on with our work. 
 
 ### Friday
+Friday was a pretty quiet day, 
 
 # Week 2
 Week 2 was more about finding a good research question with a fitting concept and applying the knowledge you gained from week 1 about functional programming on the parking datasets.
