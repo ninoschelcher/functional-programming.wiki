@@ -5,7 +5,7 @@
 - [Concept Visualization](https://github.com/ninoschelcher/functional-programming/wiki/Visualization)
 
 ### Code & Research 🔎
-- [Cleaning Data Assignment](https://github.com/ninoschelcher/functional-programming/wiki/Cleaning-Data)
+- [Survey Data Assignment](https://github.com/ninoschelcher/functional-programming/wiki/Cleaning-Data)
 - [Functional Programming](https://github.com/ninoschelcher/functional-programming/wiki/Functional-Programming)
 - [Fetching & Cleaning RDW Datasets](https://github.com/ninoschelcher/functional-programming/wiki/Fetching-&-Cleaning-RDW-Datasets)
 
