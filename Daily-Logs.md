@@ -22,11 +22,16 @@ Friday was a pretty quiet day, I went on with filling my wiki with all the stuff
 Week 2 was more about finding a good research question with a fitting concept and applying the knowledge you gained from week 1 about functional programming on the parking datasets.
 
 ### Monday
+After I had a pretty decent first week it was time to get straight into async and api's for the first lecture. This lecture really helped me with setting the first step to start working with the parking data from RDW. I hadn't really worked with API's so that was exciting for me. After the lecture I had a bit of time to implement the things i've learned in the lecture into my code. Brainstorming with my support group was the next thing on the list, we talked about the different datasets and what was possible. After the brainstorm i had a better idea of what i wanted to do but it was not as specific as i wanted to. 
 
 ### Tuesday
 
+
 ### Wednesday
 
+
 ### Thursday
+On Thursday we got a guest lecture from Serena Frijters who works as a datajournalist at The Volkskrant, she talked about her process from getting data to finding patterns in data. But to be honest i thought this lecture came a bit too late and in my opinion it would be better if the lecture was given in the first week. After the guest lecture we gave the people in our support group feedback on research questions, it wasn't really that usefull because I didn't get a lot of feedback.
 
 ### Friday
+On this day I didn't really do a lot, I made sure all my code was pushed in the morning so it was ready to be reviewed by the teachers in the afternoon. After getting feedback in the evening I got a bit stressed because of all the feedback I received. Therefore I regret I didn't do more stuff during the day like starting with D3, but I guess i'm gonna have a busy weekend.
