@@ -1,0 +1,1 @@
+This page is an overview about my daily activities and what i've been doing.
