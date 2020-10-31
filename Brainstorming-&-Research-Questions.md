@@ -108,4 +108,8 @@ usageid: "GARAGEP"
 
 ### Potential External Datasets?
 - [Parking Rates, Parking Garages and Parking Machines in Amsterdam](https://data.amsterdam.nl/datasets/vhPVaBEEW6vbCA/parkeertariefgebieden-parkeergarages-en-parkeerautomaten/) — 
-- [Static Information Charging Points in Amsterdam](https://emobilitygetstatchargingpointvipprdnl.azurewebsites.net/GetStatChargingStationProxy.svc?wsdl) —
+- [Static Information Charging Points in Amsterdam](https://emobilitygetstatchargingpointvipprdnl.azurewebsites.net/GetStatChargingStationProxy.svc?wsdl) 
+
+### Iterations
+- 
+- Changed research question after feedback from **'Is Amsterdam a good city for an electric car'** -> **'Is electric charging in Amsterdam parking an accessible option'**
