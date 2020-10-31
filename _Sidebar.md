@@ -2,7 +2,7 @@
 - [Debriefing Volkskrant](https://github.com/ninoschelcher/functional-programming/wiki/Debriefing-Volkskrant)
 - [Exploring Dataset](https://github.com/ninoschelcher/functional-programming/wiki/Exploring-Dataset)
 - [Concept](https://github.com/ninoschelcher/functional-programming/wiki/Brainstorming-&-Research-Questions)
-- [Visualization](https://github.com/ninoschelcher/functional-programming/wiki/Visualization)
+- [Concept Visualization](https://github.com/ninoschelcher/functional-programming/wiki/Visualization)
 
 ### Code & Research 🔎
 - [Cleaning Data Assignment](https://github.com/ninoschelcher/functional-programming/wiki/Cleaning-Data)
