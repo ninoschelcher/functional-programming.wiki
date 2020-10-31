@@ -12,3 +12,5 @@ I've used `map()` if I wanted to have a specific row from the survey data that I
 I think Functional Programming is pleasant to use. It's actually very natural to split up everything in functions that have their own little task/step to fulfill so it's not one big function with everything in it. It creates a good overview too of what your program does and what the flow is through all the functions.
 
 For my own data cleaning exercise I split up the process in different functions for the corresponding 'state' of the data at that part. In these functions i've used several Higher Order Functions like `map()` `forEach()` `filter()` `concat()` which helped me a lot while cleaning the data.  The program may already speak for itself by maybe only reading the names of the functions.
+
+I definitely got a better understanding of the Higher Order Functions i've listed in the paragraph above. Another thing is the variable declarations at the top of your file, instead of changing a certain value in a function you just change the variable at the top of your file. 
