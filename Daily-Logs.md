@@ -25,9 +25,10 @@ Week 2 was more about finding a good research question with a fitting concept an
 After I had a pretty decent first week it was time to get straight into async and api's for the first lecture. This lecture really helped me with setting the first step to start working with the parking data from RDW. I hadn't really worked with API's so that was exciting for me. After the lecture I had a bit of time to implement the things i've learned in the lecture into my code. Brainstorming with my support group was the next thing on the list, we talked about the different datasets and what was possible. After the brainstorm i had a better idea of what i wanted to do but it was not as specific as i wanted to. 
 
 ### Tuesday
-
+The next day I began thinking about my concept more and more. I wanted to do something with electric charging points. I began writing down some questions about electric charging and found myself a research question, together with some subquestions I started noting down the data I needed to answer these questions. I added all this stuff to my wiki as well.
 
 ### Wednesday
+Wednesday wasn't that exciting, I resumed working on my concept and started coding more for my parking concept.
 
 
 ### Thursday
