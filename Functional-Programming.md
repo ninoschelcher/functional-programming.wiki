@@ -11,6 +11,18 @@ Higher Order Functions are functions that take other functions as arguments or c
 
 I've used `map()` if I wanted to have a specific row from the survey data that I was gonna use to clean up. `filter()` was another Higher Order Function i used to filter out an array and only return the values that weren't empty. The good thing about (most) Higher Order functions is that you don't modify the original array but take the that original array and return a new one so the old array is still clean.
 
+```javascript
+const allAges = [22, 19, 69, 52];
+
+const mapExample = (ages) => {
+  return ages.map(age => age * 2 + 4)
+}
+
+const map = mapExample(allAges);
+console.log(map); // [48, 42, 142, 108]
+console.log(allAges); //[22, 19, 69, 52]
+```
+
 ## What is my opinion and how did I use Functional Programming?
 I think Functional Programming is pleasant to use. It's actually very natural to split up everything in functions that have their own little task/step to fulfill so it's not one big function with everything in it. It creates a good overview too of what your program does and what the flow is through all the functions.
 
