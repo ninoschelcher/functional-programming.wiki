@@ -3,6 +3,9 @@ In Functional Programming the program is written with (pure) functions that alwa
 
 Another 'advantage' of Functional Programming are modules. When your program gets too big because you have a lot of functions it's an option to create a module where a specific function is gonna be in. You can have all your functions in different modules and later import them into your main javascript file where you invoke all of these functions. Another upside is that your code is gonna be more reusable. I haven't done this in my project but it is one of the things I still want to do.
 
+## Immutability
+Another important principle of Functional Programming is Immutability. It means not directly modifying data. Since a lot of array's are being used in this project you always want to 'keep' the old array instead of modifying the array and removing things step by step. Luckily there are a few Higher Order Functions that allow you to return new arrays instead of modifying the array. 
+
 ## Higher Order Functions
 Higher Order Functions are functions that take other functions as arguments or can return functions as their results. You can make your program look way simpler when using Higher Order Functions. A few off these Higher Order Functions are `map()` `filter()` `sort()` `forEach`. Instead of looping over your array to get all values, you can use `forEach()` to print all values to your console. Or instead of using `forEach` you can use `map()` to create a new array with the results of the provided function called on every element. 
 
