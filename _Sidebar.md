@@ -10,5 +10,5 @@
 - [Fetching & Cleaning RDW Datasets](https://github.com/ninoschelcher/functional-programming/wiki/Fetching-&-Cleaning-RDW-Datasets)
 
 ### Log & Reflection 🙇 
-- [Stand-up Logs](https://github.com/ninoschelcher/functional-programming/wiki/Daily-Logs)
+- [Daily Logs](https://github.com/ninoschelcher/functional-programming/wiki/Daily-Logs)
 - [Reflection]()
